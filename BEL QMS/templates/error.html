@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ code }} — {{ title }} | BEL QMS</title>
+  <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='img/favicon.svg') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="error-page">
+  <main class="error-card">
+    <div class="error-code">{{ code }}</div>
+    <h1 style="font-size:20px;margin-bottom:10px;">{{ title }}</h1>
+    <p style="color:#64748b;margin:0 0 24px;">{{ message }}</p>
+    <a href="{{ back_url }}" class="btn btn-primary">Return to Dashboard</a>
+  </main>
+</body>
+</html>
